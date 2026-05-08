@@ -1,0 +1,5 @@
+# Railway config-as-code (optional). Set each service's Root Directory to `frontend` in the dashboard.
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
